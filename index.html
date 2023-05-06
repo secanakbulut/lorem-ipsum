@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>lorem ipsum</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>lorem ipsum</h1>
+    <p class="sub">filler text for mockups. nothing fancy.</p>
+
+    <section class="controls">
+      <div class="row">
+        <label>unit</label>
+        <select id="unit">
+          <option value="paragraphs">paragraphs</option>
+          <option value="sentences">sentences</option>
+          <option value="words">words</option>
+        </select>
+      </div>
+
+      <div class="row">
+        <label for="count">count</label>
+        <input id="count" type="number" min="1" max="50" value="3">
+      </div>
+
+      <div class="row check">
+        <input id="wrap" type="checkbox">
+        <label for="wrap">wrap in html (p, h2 alternating)</label>
+      </div>
+
+      <div class="row">
+        <button id="gen">generate</button>
+        <button id="copy" class="ghost">copy</button>
+      </div>
+    </section>
+
+    <section class="out">
+      <pre id="preview"></pre>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
