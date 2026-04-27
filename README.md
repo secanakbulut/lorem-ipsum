@@ -1,5 +1,10 @@
 # lorem-ipsum
 
+<p align="center">
+  <img src="docs/screenshot.png" width="48%"/>
+  <img src="docs/screenshot-2.png" width="48%"/>
+</p>
+
 small lorem ipsum generator. paragraphs, sentences, or words. has an option to wrap the output in html tags so you can paste it straight into a mockup.
 
 ## what it does
